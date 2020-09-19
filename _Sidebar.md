@@ -1,4 +1,4 @@
-* About
-* Document
-* Download
+* 关于
+* 文档
+* 下载
 * [如何参与项目 (zh-CN)](https://github.com/deeplang-org/deeplang/wiki/如何参与项目)
