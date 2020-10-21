@@ -6,6 +6,9 @@
   * [构建](Setup-Project)
   * [TODO List](Todo-List)
 * Deeplang语言虚机
-  * [Deepvm](Deepvm)
+  * [虚机](Deepvm)
   * [前端](Front)
   * [后端](Back)
+* CCB配置控制委员会
+  * [成员](Memnbers)
+  * [职责](Duty)
