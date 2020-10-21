@@ -5,9 +5,7 @@
 * 开发者
   * [构建](Setup-Project)
   * [TODO List](Todo-List)
-* Deeplang compiler design
+* Deeplang语言虚机
+  * [Deepvm](Deepvm)
   * [前端](Front)
-  * [中端](Middle)
-* Deeplang vm design
-  * [wasm](Wasm)
-  * [other](Other)
+  * [后端](Back)
