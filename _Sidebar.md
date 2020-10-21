@@ -1,6 +1,6 @@
-* 关于
-* 文档
-* 下载
+* [关于](Home)
+* [文档](Documents)
+* [下载](Download)
 * [如何参与项目 (zh-CN)](如何参与项目)
 * 开发者
   * [构建](Setup-Project)
@@ -9,5 +9,5 @@
   * [前端](Front)
   * [中端](Middle)
 * Deeplang vm design
-  * [wasm](Wasm)
+  * [wasm](Wasm)
   * [other](Other)
