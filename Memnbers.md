@@ -13,6 +13,8 @@
 | 周子栋 | 1114941413@qq.com       | 清华大学     | DeepVM后端                      |
 | 宋政钦 | 3324223350@qq.com       | 清华大学     | parser设计以及ast优化           |
 | 滕泓宇 | joey.teng.dev@gmail.com | 帝国理工大学 | DeepVM后端，内存管理设计        |
+| 吴文皓 | suwenhao.personal@gmail.com | 伊利诺伊大学     | 编程语言测试                    |
+| 马昊天 | 2398419426@buaa.edu.cn      | 北京航空航天大学 | parser设计以及ast优化           |
 | 杨海龙 | swubear@163.com         | 华为         | 虚机设计指导                    |
 | 林吟风 | ***                     | 华为         | 语言设计指导                    |
 | 张淞   | ***                     | 华为         | 语言设计指导                    |
