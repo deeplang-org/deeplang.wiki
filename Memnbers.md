@@ -17,7 +17,8 @@
 | 马昊天 | 2398419426@buaa.edu.cn      | 北京航空航天大学 | parser设计以及ast优化      |
 | 熊靖   | 20125257@bjtu.edu.cn        | 北京交通大学     | Deepvm后端，interpreter    |
 | 李畅   | lichang0113@qq.com          | 北京交通大学     | Deepvm后端，loader         |
-| 陈文岗 | pyyzcwg2833@outlook.com  ‎   | 中国科学院大学   | type checker设计           |
+| 陈文岗 | pyyzcwg2833@outlook.com     | 中国科学院大学   | type checker设计           |
+| 罗子健 | 1363071121@qq.com           | 河北大学         | Deepvm后端                 |
 | 杨海龙 | swubear@163.com             | 华为             | 虚机设计指导，社区管理     |
 | 林吟风 | ***                         | 华为             | 语言设计指导               |
 | 张淞   | ***                         | 华为             | 语言设计指导               |
