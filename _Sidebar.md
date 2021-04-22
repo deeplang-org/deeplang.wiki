@@ -7,10 +7,10 @@
   * [构建](Setup-Project)
   * [TODO List](Todo-List)
 * Deeplang语言特性
-  * Per-Region GC
-  * 代数数据类型
-  * 委托
-  * 继承
+  * [Per-Region GC](Per-Region-GC)
+  * [代数数据类型](ADT)
+  * [委托](Commission)
+  * [继承](Inherit)
 * Deeplang语言虚机
   * [虚机](Deepvm)
   * [前端](Front)
