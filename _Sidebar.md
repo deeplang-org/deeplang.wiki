@@ -6,6 +6,11 @@
   * [分支](Branchs)
   * [构建](Setup-Project)
   * [TODO List](Todo-List)
+* Deeplang语言特性
+  * Per-Region GC
+  * 代数数据类型
+  * 委托
+  * 继承
 * Deeplang语言虚机
   * [虚机](Deepvm)
   * [前端](Front)
