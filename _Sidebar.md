@@ -5,21 +5,21 @@
 * 开发者
   * [分支](Branchs)
   * [构建](Setup-Project)
-  * [TODO List](Todo-List)
   * [小组](Group)
+  * [TODO List](Todo-List)
 * Deeplang语言特性
   * [数据类型](Data-Type)
-  * [字符类型](String-Type)
+  * [字符类型](Char-Type)
   * [静态结构化类型](Static-Struct-Type)
   * [代数数据类型](ADT)
   * [委托](Delegate)
   * [鸭子类型](Duck-Type)
-  * [内存管理](Deep-Memory)
   * [控制语句](Control)
+  * [内存管理](Deep-Memory)
 * Deeplang语言虚机
   * [虚机](Deepvm)
-  * [前端](Front)
-  * [后端](Back)
+  * [前端](Front-End)
+  * [后端](Back-End)
 * CCB配置控制委员会
-  * [成员](Memnbers)
+  * [成员](CCB-Memnbers)
   * [职责](Duty)
