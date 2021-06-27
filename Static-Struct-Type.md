@@ -6,7 +6,7 @@ type show {
 }
 type Foo() impl {
     fun show(this: This) -> string {
-        return "hello deeplang"
+        return "Hello Deeplang"
     }
 }
 let foo: Show = new Foo()
