@@ -8,14 +8,14 @@
   * [TODO List](Todo-List)
   * [小组](Group)
 * Deeplang语言特性
-  * [数据类型](Number-Type)
+  * [数据类型](Data-Type)
   * [字符类型](String-Type)
   * [静态结构化类型](Static-Struct-Type)
   * [代数数据类型](ADT)
   * [委托](Delegate)
-  * [鸭子类型](Duck)
-  * [内存管理](Deep-Mem)
-  * [流程控制](Control-Flow)
+  * [鸭子类型](Duck-Type)
+  * [内存管理](Deep-Memory)
+  * [控制语句](Control)
 * Deeplang语言虚机
   * [虚机](Deepvm)
   * [前端](Front)
