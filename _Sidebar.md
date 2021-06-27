@@ -10,11 +10,12 @@
 * Deeplang语言特性
   * [数据类型](Number-Type)
   * [字符类型](String-Type)
+  * [静态结构化类型](Static-Struct-Type)
   * [代数数据类型](ADT)
-  * [流程控制](Control-Flow)
   * [委托](Commission)
-  * [继承](Inherit)
+  * [鸭子类型](Duck)
   * [内存管理](Deep-Mem)
+  * [流程控制](Control-Flow)
 * Deeplang语言虚机
   * [虚机](Deepvm)
   * [前端](Front)
