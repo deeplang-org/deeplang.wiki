@@ -11,7 +11,7 @@
   * [数据类型](Number-Type)
   * [字符类型](String-Type)
   * [代数数据类型](ADT)
-  * [流程控制(Control-Flow)
+  * [流程控制](Control-Flow)
   * [委托](Commission)
   * [继承](Inherit)
   * [内存管理](Deep-Mem)
