@@ -1,4 +1,4 @@
-## 讨论组
+## 讨论组(微信)
 * Deeplang frontend
 * Deeplang backend
 * Deeplang Type System
