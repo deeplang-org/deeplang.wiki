@@ -37,4 +37,7 @@
 
 | 待做 | 状态 |
 | - | - |
-| Read intel wasm vm | x |
+| Read intel wasm vm | done |
+| basic calc | done |
+| method call | done |
+| control flow | x|
