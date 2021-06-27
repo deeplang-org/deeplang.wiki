@@ -9,6 +9,6 @@ type Person (
     name: string,
     as animal: Animal // delegate
 )
-let p: Person = new Person()
+let p: Person = new Person();
 p.weight // p.animal.weight
 ```
