@@ -12,7 +12,7 @@
   * [字符类型](String-Type)
   * [静态结构化类型](Static-Struct-Type)
   * [代数数据类型](ADT)
-  * [委托](Commission)
+  * [委托](delegate)
   * [鸭子类型](Duck)
   * [内存管理](Deep-Mem)
   * [流程控制](Control-Flow)
