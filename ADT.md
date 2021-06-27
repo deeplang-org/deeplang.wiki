@@ -20,7 +20,7 @@ type Person (
     name: string
 ) impl Show {
     fun show(this: This) -> string {
-        return "xxx"
+        return "Hello Deeplang"
     }
 }
 
@@ -29,7 +29,7 @@ type Person [
     Person(age: i32, name: string)
 ] impl Show {
     fun show(this: This) -> string {
-        return "xxx"
+        return "Hello Deeplang"
     }
 }
 ```
