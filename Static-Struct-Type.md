@@ -6,8 +6,8 @@ type show {
 }
 type Foo() impl {
     fun show(this: This) -> string {
-        return "Hello Deeplang"
+        return "Hello Deeplang";
     }
 }
-let foo: Show = new Foo()
+let foo: Show = new Foo();
 ```
