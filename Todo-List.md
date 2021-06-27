@@ -24,6 +24,7 @@
 | Complete primitive data type | x |
 | control structure | x |
 | method call | x |
+| ADT | x |
 
 ### 中端
 
