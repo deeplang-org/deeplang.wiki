@@ -13,17 +13,16 @@
 | 周子栋 | 1114941413@qq.com           | 清华大学         | DeepVM后端                 |
 | 宋政钦 | 3324223350@qq.com           | 清华大学         | parser设计以及ast优化      |
 | 滕泓宇 | joey.teng.dev@gmail.com     | 帝国理工大学     | DeepVM后端，内存管理设计   |
+| 陈亦棠 | yc4120@ic.ac.uk             | 帝国理工大学     | DeepVM后端，内存管理设计   |
 | 吴文皓 | suwenhao.personal@gmail.com | 伊利诺伊大学     | 编程语言测试               |
 | 马昊天 | 2398419426@buaa.edu.cn      | 北京航空航天大学 | parser设计以及ast优化      |
 | 熊靖   | 20125257@bjtu.edu.cn        | 北京交通大学     | Deepvm后端，interpreter    |
 | 李畅   | lichang0113@qq.com          | 北京交通大学     | Deepvm后端，loader         |
 | 陈文岗 | pyyzcwg2833@outlook.com     | 中国科学院大学   | type checker设计           |
 | 罗子健 | 1363071121@qq.com           | 河北大学         | Deepvm后端                 |
-| 马子杰 | 374417818@qq.com            | 中国科技大学     | Deepvm后端，内存管理设计   |
 | 刘请   | guest0x0@outlook.com        | 华南理工大学     | 语法设计，内存管理设计     |
 | 杨海龙 | swubear@163.com             | 华为             | 虚机设计指导，社区管理     |
-| 林吟风 | ***                         | 华为             | 语言设计指导               |
 | 张淞   | ***                         | 华为             | 语言设计指导               |
-| 马川江 | ***                         | 华为             | 编译器指导                 |
-| 刘晓莹 | ***                         | 华为             | 语言设计指导               |
+| 刘晓英 | ***                         | 华为             | 编译器指导                 |
+| 俞安琪 | ***                         | 华为             | 编译器指导                 |
 | 吴森   | ***                         | 华为             | 语法设计指导               |
