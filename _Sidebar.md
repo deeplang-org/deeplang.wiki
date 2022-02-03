@@ -20,6 +20,6 @@
   * [虚机](Deepvm)
   * [前端](Front-End)
   * [后端](Back-End)
-* CCB配置控制委员会
+* CCB更改控制委员会
   * [成员](CCB-Memnbers)
   * [职责](Duty)
