@@ -1,4 +1,4 @@
-## Deeplang配置控制委员会（CCB）
+## Deeplang更改控制委员会（CCB）
 
 ### CCB成员
 
